@@ -1,33 +1,33 @@
-# Sistema de Lanchonete
+# Snack Bar Management System
 
-Aplicativo desenvolvido em React Native para o gerenciamento de uma lanchonete, com controle de pedidos, mesas, funcionários, cardápio e do fluxo de produção na cozinha.
+A React Native app for managing a snack bar, with order, table, staff and menu control and the kitchen production flow.
 
-> Projeto final da disciplina de Soluções Mobile do curso Técnico em Informática (Colégio SATC).
+> Final project for the Mobile Solutions course in the IT Technician program at Colégio SATC (2026), built by a team of three. This project was the starting point for the [Restaurant Management System](https://github.com/1kaiki/Sistema-Gestao-Restaurante), my capstone project. The app's interface is in Portuguese.
 
-**Integrantes:** Gustavo Budny, João Gabriel e Kaiki Mariano
+**Team:** Gustavo Budny, João Gabriel and Kaiki Pereira Mariano
 
-## Objetivo
+## Goal
 
-Otimizar o atendimento em lanchonetes integrando garçom, cozinha e gerente, trazendo mais organização, controle e agilidade no processamento dos pedidos.
+Speed up service at snack bars by connecting waiter, kitchen and manager, bringing more organization, control and agility to order processing.
 
-## Funcionalidades
+## Features
 
-### Cozinha
-- Visualização dos pedidos recebidos
-- Atualização do status dos pedidos
+### Kitchen
+- View incoming orders
+- Update order status
 
-### Garçom
-- Visualização das mesas (ocupadas ou livres)
-- Registro de pedidos
-- Edição de pedidos
-- Controle do status das mesas
+### Waiter
+- View tables (occupied or free)
+- Place orders
+- Edit orders
+- Control table status
 
-### Gerente
-- Cadastro, edição e exclusão de funcionários
-- Gerenciamento geral das mesas
-- Acompanhamento das operações da lanchonete
+### Manager
+- Create, edit and delete staff members
+- Manage all tables
+- Follow the snack bar's operations
 
-## Tecnologias
+## Tech stack
 
 - React Native
 - Expo
@@ -36,32 +36,32 @@ Otimizar o atendimento em lanchonetes integrando garçom, cozinha e gerente, tra
 - Firebase Firestore
 - React Navigation
 
-## Como rodar
+## How to run
 
-1. Clone o repositório:
+1. Clone the repository:
 
    ```bash
    git clone https://github.com/1kaiki/Sistema_Lanchonete.git
    ```
 
-2. Acesse a pasta do projeto:
+2. Go to the project folder:
 
    ```bash
    cd Sistema_Lanchonete/Projeto-Mobile
    ```
 
-3. Instale as dependências:
+3. Install the dependencies:
 
    ```bash
    npm install
    ```
 
-4. Execute o projeto:
+4. Start the project:
 
    ```bash
    npx expo start
    ```
 
-## Configuração do Firebase
+## Firebase setup
 
-O projeto usa o Firebase para armazenar e gerenciar os dados. Configure as credenciais no arquivo `Projeto-Mobile/Services/FirebaseConfig.js` com as informações do seu projeto criado no Firebase Console.
+The project uses Firebase to store and manage data. Set your own project's credentials in `Projeto-Mobile/Services/FirebaseConfig.js`, using the values from your project in the Firebase Console.
